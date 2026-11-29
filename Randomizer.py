@@ -15,7 +15,7 @@ characters = [
     "Sumire", "Azami", "Tanpopo",
     "Dokudami", "Aogiri", "Shakuyaku",
     "Hana", "Konoha"
-    ]
+]
 
 def randomChar():
     return characters[random.randint(0, len(characters) - 1)]
@@ -25,7 +25,7 @@ teams = [
     "Team Tiger", "Team Rabbit", "Team Dragon",
     "Team Snake", "Team Horse", "Team Sheep",
     "Team Monkey", "Team Rooster", "Team Boar"
-    ]
+]
 
 def randomTeam():
     return teams[random.randint(0, len(teams) - 1)]
@@ -35,7 +35,7 @@ months = [
     "April", "May", "June",
     "July", "August", "September",
     "October", "November", "December"
-    ]
+]
 
 def randomDate():
     month = months[random.randint(0, len(months) - 1)]
@@ -105,7 +105,7 @@ likes = [
     "Days Off", "Fish Bones", "Go",
     "People Who Work Diligently", "Sumire", "Spike Justu\*",
     "Find the Way Justu\*", "Power", "Running"
-    ]
+]
 
 def randomLike():
     return likes[random.randint(0, len(likes) - 1)]
@@ -123,10 +123,27 @@ dislikes = [
     "Fights", "Sazanka", "Learning in Class",
     "Insincere People", "Plans", "Angry Sumire",
     "Being Made Fun Of", "Being Made Fun Of", "Being Called Stupid"
-    ]
+]
 
 def randomHate():
     return dislikes[random.randint(0, len(dislikes) - 1)]
+
+jutsus = [
+    "All of them", "Smokescreen Jutsu", "None", "Come Here Jutsu",
+    "Martial Arts", "Martial Arts", "Concealment Jutsu",
+    "Martial Arts", "Archery", "Still in Training",
+    "Thread Jutsu", "Speed Jutsu", "Cooking",
+    "Singing Jutsu", "Drum", "Martial Arts", "Kusarigama",
+    "Whirlwind Jutsu", "Intuition", "Directional Distortion Jutsu",
+    "Sleep Bell Jutsu", "Hypnosis", "Transformation Jutsu", "Shadow Step Jutsu",
+    "Almost all of them", "Traps", "Invisibility Jutsu",
+    "Medical Treatment Jutsu", "Shuriken Clone", "Medical Treatment Jutsu",
+    "Transparency Jutsu", "Escape Jutsu", "Spike Jutsu",
+    "Find the Way Jutsu", "Iai", "Knock Down"
+]
+
+def randomJutu():
+    return jutsus[random.randint(0, len(jutsus) - 1)]
 
 print(randomChar())
 print(randomTeam())
@@ -134,3 +151,4 @@ print(randomDate())
 print(randomSize())
 print(randomLike())
 print(randomHate())
+print(randomJutu())
