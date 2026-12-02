@@ -103,8 +103,8 @@ likes = [
     "Her Cuteness", "Hinagiku's Cuteness", "Hinagiku", "Kibushi", "Meat",
     "Training Alone", "Reading", "Training",
     "Days Off", "Fish Bones", "Go",
-    "People Who Work Diligently", "Sumire", "Spike Justu\*",
-    "Find the Way Justu\*", "Power", "Running"
+    "People Who Work Diligently", "Sumire", "Freedom",
+    "Meat", "Power", "Running"
 ]
 
 def randomLike():
@@ -112,11 +112,11 @@ def randomLike():
 
 dislikes = [
     "Bad Kids", "Overly Friendly People", "Hunger", "Being Busy",
-    "Sudden Rain", "Dark Places", "Feeling of Expectation Towards Herself",
+    "Sudden Rain", "Dark Places", "Expectations of Herself",
     "Mushrooms", "Hairy Caterpillars", "Being Pampered",
     "People Who Don't Listen", "Studying", "Swimming",
     "Bugs", "Centipedes", "Noisy People",
-    "Half-Hearted People", "People Who Say Trivial Things", "Violence",
+    "Half-Hearted People", "People Who Nitpick", "Violence",
     "People Who Get in the Way of the Two of Them",
     "Things That Are Cuter Than Her", "Hinagiku's Opponents", "Vegetables",
     "People Who Talk Alot", "Bugs", "The Cold",
@@ -133,7 +133,7 @@ jutsus = [
     "Martial Arts", "Martial Arts", "Concealment Jutsu",
     "Martial Arts", "Archery", "Still in Training",
     "Thread Jutsu", "Speed Jutsu", "Cooking",
-    "Singing Jutsu", "Drum", "Martial Arts", "Kusarigama",
+    "Singing Jutsu", "Drum", "Martial Arts", "Sickle and Chain",
     "Whirlwind Jutsu", "Intuition", "Directional Distortion Jutsu",
     "Sleep Bell Jutsu", "Hypnosis", "Transformation Jutsu", "Shadow Step Jutsu",
     "Almost all of them", "Traps", "Invisibility Jutsu",
